@@ -514,7 +514,7 @@ export default function Home() {
           </div>
           <address className="visit">
             <div>
-              <strong>Address</strong>Gurugram, Haryana
+              <strong>Address</strong>Gurugram
             </div>
             <div>
               <strong>Opening hours</strong>2:30 pm – 12:00 am
